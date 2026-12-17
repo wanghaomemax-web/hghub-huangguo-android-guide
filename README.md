@@ -32,11 +32,9 @@
 
 ### 1. 下载安装包
 
-打开本仓库的 [Releases](../../releases/latest)，下载：
+打开本仓库的 [Releases](../../releases/latest)，或直接点击下面的安装包下载：
 
-```text
-HGhub-0.0.6-arm64-v8a.apk
-```
+[下载 HGhub-0.0.6-arm64-v8a.apk](https://github.com/wanghaomemax-web/hghub-huangguo-android-guide/releases/download/v0.0.6/HGhub-0.0.6-arm64-v8a.apk)
 
 下载完成后不要改文件名，先确认文件大小正常。需要核对文件是否完整时，可以校验上面的 SHA-256。
 
