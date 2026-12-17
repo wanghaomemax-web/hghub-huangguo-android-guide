@@ -1,0 +1,4 @@
+# APK 通过 GitHub Releases 分发，不提交到仓库正文
+*.apk
+.DS_Store
+Thumbs.db
